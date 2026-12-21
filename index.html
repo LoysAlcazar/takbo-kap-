@@ -1,1 +1,135 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="TAKBO, KAP! - A funny 3D endless runner game.">
+
+  <title>TAKBO, KAP! — 3D Runner</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- GAME CONTAINER -->
+  <main id="game-container">
+
+    <!-- 3D GAME WILL APPEAR HERE -->
+
+    <!-- TOP HUD -->
+    <section id="hud">
+
+      <div class="hud-item">
+        <span class="hud-label">SCORE</span>
+        <span id="score">0</span>
+      </div>
+
+      <div class="hud-item">
+        <span class="hud-label">COINS</span>
+        <span id="coins">0</span>
+      </div>
+
+      <div class="hud-item">
+        <span class="hud-label">BEST</span>
+        <span id="best">0</span>
+      </div>
+
+    </section>
+
+    <!-- START SCREEN -->
+    <section id="start-screen" class="game-screen">
+
+      <div class="menu-content">
+
+        <p class="game-tag">THE GREAT ESCAPE</p>
+
+        <h1>TAKBO,<br>KAP!</h1>
+
+        <p class="game-description">
+          Takbo na! May humahabol na auditor!
+        </p>
+
+        <button id="start-button" class="main-button">
+          START GAME
+        </button>
+
+        <p class="control-hint">
+          Swipe to move • Jump • Slide
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- GAME OVER SCREEN -->
+    <section id="game-over-screen" class="game-screen hidden">
+
+      <div class="menu-content">
+
+        <p class="game-tag">END OF THE RUN</p>
+
+        <h2>GAME OVER!</h2>
+
+        <p class="game-description">
+          Nahuli ka, Kap!
+        </p>
+
+        <div class="result-box">
+          <span>YOUR SCORE</span>
+          <strong id="final-score">0</strong>
+        </div>
+
+        <button id="restart-button" class="main-button">
+          PLAY AGAIN
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- MOBILE CONTROLS -->
+    <section id="mobile-controls">
+
+      <div class="movement-controls">
+
+        <button id="left-button" class="control-button" aria-label="Move left">
+          ◀
+        </button>
+
+        <button id="right-button" class="control-button" aria-label="Move right">
+          ▶
+        </button>
+
+      </div>
+
+      <div class="action-controls">
+
+        <button id="slide-button" class="control-button action-button" aria-label="Slide">
+          SLIDE
+        </button>
+
+        <button id="jump-button" class="control-button action-button" aria-label="Jump">
+          JUMP
+        </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- GAME JAVASCRIPT -->
+  <script type="module" src="game.js"></script>
+
+</body>
+</html>
+
